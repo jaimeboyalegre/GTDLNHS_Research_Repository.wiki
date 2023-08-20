@@ -1,5 +1,4 @@
-Welcome to the GTDLNHS_Research_Repository Wiki!
-GTDLNHS Research Repository Wiki
+
 
 Welcome to the GTDLNHS Research Repository Wiki! Here, you'll find a comprehensive information collection related to the General Tiburcio De Leon National High School's (GTDLNHS) research endeavors. This wiki is designed to serve as a hub for researchers, students, and enthusiasts interested in exploring the various research projects, findings, and resources produced by the GTDLNHS community.
 
